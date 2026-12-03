@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Sofia&display=swap');
+
+:root{
+    --primary-bg-color: rgb(36, 32, 32);
+}
+
+body {
+    background-color: var(--primary-bg-color);
+    color: wheat;
+}
+
+h2 {
+    font-weight: 900;
+    font-size: 35px;
+    font-style: italic;
+    text-shadow: 0 0 5px red;
+    color: var(--primary-bg-color);
+    font-family: "Sofia", cursive;
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+div {
+    font-size: 20px;
+    background-color: lightblue;
+    width: 300px;
+    border: 15px solid green;
+    padding: 50px;
+    margin: 20px;
+    outline: 10px solid gray;
+    color: brown;
+    text-align: justify;
+    text-decoration: underline;
+    text-decoration-color: blue;
+    text-decoration-style: wavy;
+    /* letter-spacing: 2px; */
+}
+
+.abc {
+    display: block;
+}
+
+.container {
+    border: 2px dashed #888;
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+    height: 300px;
+    /* Dijadikan acuan untuk elemen absolute di dalamnya */
+    position: relative;
+}
+
+.box {
+    width: 40px;
+    height: 20px;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 10px;
+    padding: 0;
+}
+
+/* 1. STATIC: Posisi default, top & left diabaikan */
+
+/* 3. ABSOLUTE: Keluar dari aliran, menempel relatif ke .container (parent) */
+/* .absolute-box {
+    background-color: #f1c40f;
+    color: #222;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+} */
+
+.absolute-box{
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: -30px;
+    margin-right: -30px;
+    transform: rotate(0deg);
+    animation-name: myAnimation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes myAnimation{
+    0%{transform: rotate(0deg);}
+    25%{transform: rotate(90deg);}
+    50%{transform: rotate(180deg);}
+    75%{transform: rotate(270deg);}
+    100%{transform: rotate(360deg);}
+}
